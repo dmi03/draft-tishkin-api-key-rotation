@@ -49,7 +49,7 @@ Issuer:
 
 # Discovery
 
-# Discovery Request
+## Discovery Request
 
 The client obtains the API's HTTPS origin from its configuration and sends a GET request to `/.well-known/api-key-rotation` at that origin {{!RFC8615}}.
 
@@ -300,7 +300,7 @@ Change controller:
 : IETF
 
 Specification document(s):
-: This document, {{discovery}}.
+: This document, {{discovery-request}}.
 
 Status:
 : permanent
