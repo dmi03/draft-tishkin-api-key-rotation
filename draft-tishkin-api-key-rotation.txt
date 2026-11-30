@@ -520,7 +520,7 @@ Content-Length: 96
 
    Change controller:  IETF
 
-   Specification document(s):  This document, Section 3.
+   Specification document(s):  This document, Section 4.
 
    Status:  permanent
 
